@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Music Player</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="player">
+
+
+  <h2 id="title">Song Title</h2>
+  <p id="artist">Artist</p>
+
+  <!-- AUDIO TAG MUST BE HERE -->
+  <audio id="audio"></audio>
+
+  <input type="range" id="progress" value="0">
+
+  <div class="time">
+    <span id="current">0:00</span>
+    <span id="duration">0:00</span>
+</div>
+  <div class="controls">
+    <button onclick="prevSong()">Prev</button>
+    <button onclick="playPause()">Play</button>
+    <button onclick="nextSong()">Next</button>
+    
+  </div>
+
+  <div class="volume">
+    <input type="range" min="0" max="1" step="0.01"
+           onchange="setVolume(this.value)">
+  </div>
+
+  <ul id="playlist"></ul>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
+
